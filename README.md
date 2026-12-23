@@ -1,16 +1,78 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**dev-mohammad78/dev-mohammad78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohammad 👋
 
-Here are some ideas to get you started:
+### Frontend Developer | React.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building modern, responsive, and user-friendly web applications.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/dev-mohammad78/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/dev-mohammad78">
+  <img src="https://img.shields.io/badge/GitHub-Follow-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🛠 Tech Stack & Skills
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,redux,vite" />
+</p>
+
+### Tools & Development
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
+</p>
+
+### AI Coding & Context Engineering
+<p>
+  <img src="https://img.shields.io/badge/AI--Assisted%20Development-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Context%20Engineering-8B5CF6?style=for-the-badge" />
+</p>
+
+
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">Divar</h3>
+<p align="center">
+A full-featured classifieds platform built with React, featuring authentication, listings, search, filters, and responsive design.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss" />
+</p>
+<p align="center">
+<a href="https://github.com/dev-mohammad78/divar">View Repository</a>
+</p>
+</td>
+
+<td width="50%">
+<h3 align="center">RTK Shopping Cart</h3>
+<p align="center">
+A shopping cart application demonstrating state management with Redux Toolkit and modern React development.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" />
+<img src="https://img.shields.io/badge/Redux_Toolkit-State%20Management-764ABC?style=flat-square&logo=redux" />
+</p>
+<p align="center">
+<a href="https://dev-mohammad78shoppingcart.netlify.app/">Live Demo</a> ·
+<a href="https://github.com/dev-mohammad78/rtk-shopping-cart-app">Repository</a>
+</p>
+</td>
+</tr>
+</table>
+
+---
