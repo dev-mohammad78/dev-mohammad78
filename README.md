@@ -33,9 +33,10 @@ Building modern, responsive, and user-friendly web applications.
 </p>
 
 ### AI Coding & Context Engineering
+### AI Coding & Context Engineering
 <p>
-  <img src="https://img.shields.io/badge/AI--Assisted%20Development-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Context%20Engineering-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
 </p>
 
 
